@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<title>Takk for bestillingen!</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="bg">
+<div class="edda">
+<style>
+    body{
+        background-image: url("retro-images-9038401 (1).jpg");
+        background-repeat: no-repeat;
+        background-size: cover;
+       
+    }
+    p {
+         color: #fff;
+    }
+</style>
+
+
+<h1>Takk for din booking!</h1>
+
+
+<div class="infobox">
+<p id="navn"></p>
+<p id="adresse"></p>
+<p id="telefon"></p>
+<p id="epost"></p>
+<p id="pass"></p>
+</div>
+</div>
+
+<script>
+
+    const queryString = window.location.search;
+    const urlParams = new URLSearchParams(queryString);
+
+    // Get a specific parameter's value
+    const navn = urlParams.get('navn');
+    const adresse = urlParams.get('adresse');
+    const telefon = urlParams.get('telefon');
+    const epost = urlParams.get('epost');
+    const pass = urlParams.get('pass');
+
+    console.log(navn, adresse, telefon, epost, pass)
+
+    document.getElementById("navn").textContent = "Navn: " + navn;
+    document.getElementById("adresse").textContent = "Adresse: " + adresse;
+    document.getElementById("telefon").textContent = "Telefon: " + telefon;
+    document.getElementById("epost").textContent = "E-post: " + epost;
+    document.getElementById("pass").textContent = "Type pass: " + pass;
+
+
+</script>
+
+</body>
+</html>

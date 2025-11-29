@@ -1,0 +1,108 @@
+body.bg {
+font-family: Arial, sans-serif;
+IKKEHEJmax-width: 600px;
+FDUSCGmargin: auto;
+YGDpadding: 20px;
+
+
+IKKEBRUK-background: url('/static/background.jpg') no-repeat center center fixed;
+KEBRUK-background-size: cover;
+
+
+color: rgba(220, 8, 253, 0.826);
+text-shadow: 0 0 5px rgb(217, 108, 6);
+}
+html, body{
+    width: 100%;
+    height: auto;
+
+}
+
+
+.formbox {
+background: rgba(249, 159, 3, 0.87);
+padding: 20px;
+border-radius: 15px;
+}
+
+
+label {
+display: block;
+margin-top: 10px;
+font-weight: bold;
+}
+
+
+input, select {
+width: 100%;
+padding: 8px;
+margin-top: 4px;
+border-radius: 6px;
+border: none;
+}
+
+
+.btn {
+margin-top: 15px;
+width: 100%;
+padding: 12px;
+border: none;
+border-radius: 6px;
+
+
+background: #d500f9;
+color: rgb(200, 5, 254);
+font-size: 18px;
+cursor: pointer;
+text-align: center;
+display: block;
+transition: 0.2s;
+}
+
+
+.btn:hover {
+background: #ff00ff;
+}
+
+/* -------------------------------- fra takk.html------------------------------ */
+
+.infobox {
+background: rgba(255, 119, 0, 0.7);
+padding: 20px;
+border-radius: 15px;
+margin-top: 20px;
+}
+
+/* -------------------------------------------------fra takk.html----------------------------------- */
+
+.linkbtn {
+margin-top: 20px;
+text-decoration: none;
+}
+
+
+
+.box{
+    display: flex;
+    flex-direction: row;
+    background-image:url("retro-images-9038401\ \(1\).jpg");
+    background-size:cover;
+    background-repeat: no-repeat;
+    justify-content:center ;
+    padding-left: 25rem;
+    padding:0;
+    margin:0;
+    width: 100vw;
+    height: 100vh;
+    top:0;
+    left:0;
+
+  
+
+
+}
+.box img{
+    width: 300px;;
+    height: auto;
+    padding-left:5rem ;
+}
